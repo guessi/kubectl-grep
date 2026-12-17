@@ -1,3 +1,9 @@
+# v1.34.0 / 2026-12-17
+
+* Build with Kubernetes Client SDK v1.37.4
+* Bump dependencies
+* Build with go1.27.5
+
 # v1.33.0 / 2026-10-22
 
 * Build with Kubernetes Client SDK v1.36.5
